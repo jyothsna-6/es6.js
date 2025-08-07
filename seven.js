@@ -1,0 +1,86 @@
+let cars=[
+{
+    model:"civic",
+    price:22000,
+    brand:"honda",
+    color:"red"
+},
+{
+    model:"corolla",
+    price:21000,
+    brand:"toyota",
+    color:"blue"
+},
+{
+    model:"model 3",
+    price:40000,
+    brand:"tesla",
+    color:"white"
+},
+{
+    model:"mustang",
+    price:45000,
+    brand:"ford",
+    color:"black"
+},
+{
+    model:"A4",
+    price:30000,
+    brand:"audi",
+    color:"silver"
+},
+{
+    model:"camry",
+    price:25000,
+    brand:"toyota",
+    color:"gray"
+},
+{
+    model:"accord",
+    price:28000,
+    brand:"honda",
+    color:"green"
+},
+{
+    model:"model S",
+    price:29000,
+    brand:"tesla",
+    color:"orange"
+},
+{
+    model:"F-150",
+    price:18000,
+    brand:"ford",
+    color:"yellow"
+},
+{
+    model:"Q5",
+    price:32000,
+    brand:"audi",
+    color:"purple"
+},
+{
+    model:"altima",
+    price:22000,
+    brand:"nissan",
+    color:"brown"
+},
+{
+    model:"CX-5",
+    price:55000,
+    brand:"mazada",
+    color:"pink"
+},
+{
+    model:"impreza",
+    price:15000,
+    brand:"subaru",
+    color:'drak red'
+},
+{
+    model:"golf",
+    price:46000,
+    brand:"volkswagen",
+    color:"violet"
+}
+];
